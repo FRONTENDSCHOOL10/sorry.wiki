@@ -20,6 +20,6 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |     |  1  |  2  |  3  |  4  |  5  |  6  |
 |  7  | [8](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240708-dailyScrum) |  [9](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240709-dailyScrum)  | [10](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240710-dailyScrum)  | [11](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240711-dailyScrum)  | 12  | 13  |
-| 14  | [15](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240715-dailyScrum)  | [16](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240716-dailyScrum)  | [17](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240717-dailyScrum)  | [18](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240718-dailyScrum)  | [19](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240719-dailyScrum)  | 20  |
+| 14  | [15](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240715-dailyScrum)  | [16](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240716-dailyScrum)  | [17](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240717-dailyScrum)  | [18](https://github.com/FRONTENDSCHOOL10/sorry/wiki/240718-dailyScrum)  | 19  | 20  |
 | 21  | 22  | 23  | 24  | 25  | 26  | 27  |
 | 28  | 29  | 30  |     |     |     |     |
